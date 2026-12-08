@@ -33,5 +33,5 @@ Este proyecto está destinado a fines educativos y forma parte del material de a
 Puedes utilizarlo como referencia para estudiar los fundamentos de las redes neuronales, comprender el proceso de entrenamiento mediante ejemplos y explorar cómo un modelo de inteligencia artificial puede integrarse en una aplicación interactiva.
 
 ## 👨‍🏫 Autor
-
+Sebastian Ferreira Martinez
 Proyecto desarrollado como material de apoyo para la materia **Inteligencia Artificial Aplicada en Videojuegos**, de la carrera de **Ingeniería en Videojuegos**.
