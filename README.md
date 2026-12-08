@@ -34,4 +34,5 @@ Puedes utilizarlo como referencia para estudiar los fundamentos de las redes neu
 
 ## 👨‍🏫 Autor
 Sebastian Ferreira Martinez
+
 Proyecto desarrollado como material de apoyo para la materia **Inteligencia Artificial Aplicada en Videojuegos**, de la carrera de **Ingeniería en Videojuegos**.
